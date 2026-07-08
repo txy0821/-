@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "灭世雷神剑",
+    "description": "一击必杀，带闪电特效",
+    "uuid": "cc24531c-d29b-4a38-9254-5d7ddf3fddd6",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 16, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "cc24531c-d29b-4a38-9254-5d7ddf3fddd6",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "e7eebd66-1aae-458a-9e0a-7abf212943a1",
+      "version": [1, 0, 0]
+    }
+  ]
+}
